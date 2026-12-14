@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plataforma para óticas: provador ao vivo, orçamento e painel da loja</title>
+<meta name="description" content="Aplicativo com a marca da sua ótica: provador de óculos ao vivo pela câmera, medida da DP, catálogo, orçamento com receita e pedido no WhatsApp.">
+<link rel="icon" href="./icones/favicon-32.png">
+<style>
+  :root { --verde:#123d2d; --escuro:#09271d; --ouro:#d8b66a; --claro:#f8f5ed; --texto:#1d2923; --suave:#5a665f; }
+  * { box-sizing:border-box }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--texto); background:#fff; line-height:1.55 }
+  .topo { background:var(--escuro); color:#fff; padding:56px 20px 64px; text-align:center }
+  .topo small { color:var(--ouro); letter-spacing:.18em; font-weight:700; font-size:.78rem; text-transform:uppercase }
+  h1 { font-family: Georgia, serif; font-size: clamp(1.9rem, 5vw, 3rem); margin:.4em auto .3em; max-width:820px; line-height:1.15 }
+  .topo p { max-width:640px; margin:0 auto 26px; color:#d3ddd7; font-size:1.1rem }
+  .botao { display:inline-block; background:var(--ouro); color:var(--escuro); font-weight:800; padding:14px 26px; border-radius:999px; text-decoration:none }
+  .botao.linha { background:transparent; color:#fff; border:2px solid #ffffff55; margin-left:8px }
+  main { max-width:1040px; margin:0 auto; padding:48px 20px }
+  h2 { font-family: Georgia, serif; color:var(--verde); font-size:1.8rem; margin:0 0 18px }
+  .grade { display:grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap:16px }
+  .card { border:1px solid #e6e2d6; border-radius:18px; padding:22px; background:#fff }
+  .card b { display:block; font-size:1.08rem; color:var(--verde); margin-bottom:6px }
+  .card span { color:var(--suave); font-size:.97rem }
+  .ic { font-size:1.6rem; display:block; margin-bottom:8px }
+  .faixa { background:var(--claro); border-radius:22px; padding:30px; margin-top:44px }
+  ol { padding-left:1.2em; margin:0 } li { margin:.35em 0 }
+  .nota { color:var(--suave); font-size:.92rem; margin-top:40px; text-align:center }
+  footer { text-align:center; padding:26px 20px 40px; color:var(--suave); font-size:.9rem }
+</style>
+</head>
+<body>
+  <header class="topo">
+    <small>Plataforma para óticas</small>
+    <h1>Um aplicativo com a marca da sua ótica, que vende enquanto o cliente prova</h1>
+    <p>O cliente escolhe a armação, prova no rosto pela câmera do celular, mede a distância entre as pupilas e manda o pedido completo para o seu WhatsApp. Você cuida de pedidos, clientes e receitas num painel simples.</p>
+    <a class="botao" href="./index.html?loja=joy-otica">Ver a loja de demonstração</a>
+  </header>
+  <main>
+    <h2>O que a sua ótica recebe</h2>
+    <div class="grade">
+      <div class="card"><span class="ic">🕶️</span><b>Provador ao vivo</b><span>A armação aparece no rosto em tempo real, acompanhando os movimentos da cabeça, com sombra, reflexo na lente e as hastes escondidas atrás do rosto.</span></div>
+      <div class="card"><span class="ic">📏</span><b>Medida da DP pela câmera</b><span>O app estima a distância entre as pupilas pelo tamanho da íris e manda junto no pedido. A ótica confere na entrega.</span></div>
+      <div class="card"><span class="ic">📷</span><b>Receita pela foto</b><span>O cliente fotografa a receita, o app lê os graus no próprio aparelho e ele confere antes de enviar.</span></div>
+      <div class="card"><span class="ic">🧾</span><b>Orçamento com pacotes</b><span>Armação, lentes e tratamentos com preço, pacotes com desconto e o total na hora.</span></div>
+      <div class="card"><span class="ic">💬</span><b>Pedido no WhatsApp</b><span>Armação escolhida, receita, DP, pacote, total e a foto da prova chegam prontos na conversa da loja.</span></div>
+      <div class="card"><span class="ic">🔒</span><b>Painel da loja</b><span>Cadastre armações com foto e preços, acompanhe os pedidos e guarde os clientes com as receitas, protegido por PIN.</span></div>
+    </div>
+    <div class="faixa">
+      <h2>Com a cara da sua ótica</h2>
+      <ol>
+        <li>Nome, cores, logotipo, textos e WhatsApp da sua loja.</li>
+        <li>Seu catálogo e seus preços, que você mesmo atualiza pelo painel.</li>
+        <li>Link próprio para divulgar no Instagram e no WhatsApp, e aplicativo para Android.</li>
+        <li>Funciona no celular, no computador e no tablet do balcão.</li>
+      </ol>
+    </div>
+    <p class="nota">Privacidade: a câmera, a medida da DP e a leitura da receita rodam no aparelho do cliente. Nenhuma imagem vai para servidor; a foto da prova só sai se o cliente escolher mandar.</p>
+  </main>
+  <footer>A Joy Ótica é a primeira loja da plataforma.</footer>
+</body>
+</html>
