@@ -1,6 +1,6 @@
 // Gerado por scripts/web-pwa.mjs
-const CACHE = 'otica-mxuwf0aq';
-const CASCA = ["./","./index.html","./manifest.webmanifest","./_expo/static/js/web/index-009b20750def6d6bf3d4c06d59b821cf.js","./_expo/static/js/web/index-c0051a52603af946e4eef59f8277e809.js","./assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.b4eb097d35f44ed943676fd56f6bdc51.ttf","./icones/favicon-32.png","./icones/icone-192.png","./icones/icone-512.png","./icones/icone-apple-180.png","./icones/icone-mascara-512.png"];
+const CACHE = 'otica-mxux5foy';
+const CASCA = ["./","./index.html","./manifest.webmanifest","./_expo/static/js/web/index-f0711d7d6b8f4c3930037f647605df7a.js","./_expo/static/js/web/index-fac27101b0fc9c3a9bcdd97fcb3fd675.js","./assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.b4eb097d35f44ed943676fd56f6bdc51.ttf","./icones/favicon-32.png","./icones/icone-192.png","./icones/icone-512.png","./icones/icone-apple-180.png","./icones/icone-mascara-512.png"];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CASCA)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((k) => Promise.all(k.filter((n) => n !== CACHE).map((n) => caches.delete(n)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', (e) => {
